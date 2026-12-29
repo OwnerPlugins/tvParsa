@@ -7,7 +7,7 @@ from os import environ as os_environ
 import gettext
 import os
 PluginLanguageDomain = 'parsatv'
-PluginLanguagePath = 'Extensions/parsatv/res/locale'
+PluginLanguagePath = 'Extensions/parsatv/locale'
 __version__ = "1.9"
 
 

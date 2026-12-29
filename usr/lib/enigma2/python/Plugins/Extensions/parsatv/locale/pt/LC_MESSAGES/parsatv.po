@@ -40,7 +40,7 @@ msgid "Error loading page"
 msgstr "Erro ao carregar a página"
 
 msgid "Exit"
-msgstr "Saída"
+msgstr "Sair"
 
 msgid "Loading data... Please wait"
 msgstr "Carregando dados... Aguarde"
@@ -61,7 +61,7 @@ msgid "Persian category not found"
 msgstr "Categoria persa não encontrada"
 
 msgid "Play"
-msgstr "Jogar"
+msgstr "Reproduzir"
 
 msgid "Please select ..."
 msgstr "Por favor selecione..."

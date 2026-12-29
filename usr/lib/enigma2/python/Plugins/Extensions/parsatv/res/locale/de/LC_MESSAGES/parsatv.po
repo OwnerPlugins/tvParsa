@@ -27,7 +27,7 @@ msgstr "Wählen"
 
 #: plugin.py:353
 msgid "Exit"
-msgstr "Ausfahrt"
+msgstr "Beenden"
 
 #: plugin.py:384
 msgid "PARSA SPORT"

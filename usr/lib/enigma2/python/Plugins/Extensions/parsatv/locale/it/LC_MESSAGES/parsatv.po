@@ -31,7 +31,7 @@ msgid "Congrats! You already have the latest version..."
 msgstr "Congratulazioni! Hai già l'ultima versione..."
 
 msgid "Convert"
-msgstr "Convertire"
+msgstr "Esporta Bouquet"
 
 msgid "Do you want to install update ( %s ) now?"
 msgstr "Vuoi installare l'aggiornamento (%s) adesso?"
@@ -40,10 +40,10 @@ msgid "Error loading page"
 msgstr "Errore durante il caricamento della pagina"
 
 msgid "Exit"
-msgstr "Uscita"
+msgstr "Esci"
 
 msgid "Loading data... Please wait"
-msgstr "Caricamento dati... Attendere prego"
+msgstr "Caricamento dati in corso... Attendi"
 
 msgid "Network error - please retry"
 msgstr "Errore di rete: riprova"
@@ -52,7 +52,7 @@ msgid "PARSA ALL TV"
 msgstr ""
 
 msgid "PARSA SPORT"
-msgstr ""
+msgstr "PARSA SPORT"
 
 msgid "PARSA TV CATEGORY"
 msgstr "CATEGORIA TV PARSA"
@@ -61,13 +61,13 @@ msgid "Persian category not found"
 msgstr "Categoria persiano non trovata"
 
 msgid "Play"
-msgstr "Giocare"
+msgstr "Play"
 
 msgid "Please select ..."
-msgstr "Seleziona..."
+msgstr "Seleziona Prego ..."
 
 msgid "Select"
-msgstr "Selezionare"
+msgstr "Seleziona"
 
 msgid "Sport category not found"
 msgstr "Categoria sportiva non trovata"
@@ -76,4 +76,19 @@ msgid "Update"
 msgstr "Aggiornamento"
 
 msgid "Update Aborted!"
-msgstr "Aggiornamento interrotto!"
+msgstr "Aggiornamento annullato!"
+
+msgid "New version %s is available\n\nChangelog: %s\n\nPress info_long or yellow_long button to start force updating."
+msgstr "Nuova versione %s disponibile\n\nChangelog: %s\n\nPremi il pulsante info_long o yellow_long per avviare l'aggiornamento forzato."
+
+msgid "New version %s is available.\n\nChangelog: %s \n\nDo you want to install it now?"
+msgstr "È disponibile la nuova versione %s.\n\nChangelog: %s\n\nVuoi installarla ora?"
+
+msgid "Do you want to Convert %s to favorite .tv ?\n\nAttention!! It may take some time depending\non the number of streams contained !!!"
+msgstr "Vuoi convertire %s in .tv preferito?\n\nAttenzione! Potrebbe volerci un po' di tempo a seconda del numero di stream contenuti!"
+
+msgid "Do you want to Convert to favorite .tv ?\n\nAttention!! It may take some time depending\non the number of streams contained !!!"
+msgstr "Vuoi convertire in .tv preferito?\n\nAttenzione! Potrebbe volerci un po' di tempo a seconda del numero di stream contenuti!"
+
+msgid "bouquets reloaded.."
+msgstr "bouquet ricaricati.."

@@ -27,7 +27,7 @@ msgid "Convert"
 msgstr "Tiontaigh"
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "Ar mhaith leat nuashonrú ( % s ) a shuiteáil anois?"
+msgstr "Ar mhaith leat nuashonrú ( %s ) a shuiteáil anois?"
 
 msgid "Exit"
 msgstr "Scoir"
