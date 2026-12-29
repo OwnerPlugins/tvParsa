@@ -1,17 +1,5 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: parsatv\n"
-"POT-Creation-Date: 2025-05-17 14:39+0200\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: \n"
-"Language: it\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=iso-8859-1\n"
-"Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.6\n"
-"X-Poedit-Basepath: ../../../..\n"
-"X-Poedit-SearchPath-0: plugin.py\n"
+msgstr "Project-Id-Version: parsatv\nPOT-Creation-Date: 2025-05-17 14:39+0200\nPO-Revision-Date: \nLast-Translator: \nLanguage-Team: \nLanguage: it\nX-Generator: Poedit 3.6\nX-Poedit-Basepath: ../../../..\nX-Poedit-SearchPath-0: plugin.py\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 #: plugin.py:269 plugin.py:412 plugin.py:509 plugin.py:658 plugin.py:799
 msgid "Loading data... Please wait"
@@ -27,7 +15,7 @@ msgstr "Seleziona"
 
 #: plugin.py:274
 msgid "Exit"
-msgstr "Uscire"
+msgstr "Esci"
 
 #: plugin.py:326
 #, python-format
@@ -53,7 +41,7 @@ msgid ""
 "\n"
 "Do you want to install it now?"
 msgstr ""
-"» disponibile la nuova versione %s.\n"
+"√à disponibile la nuova versione %s.\n"
 "\n"
 "Changelog: %s\n"
 "\n"
@@ -61,7 +49,7 @@ msgstr ""
 
 #: plugin.py:333
 msgid "Congrats! You already have the latest version..."
-msgstr "Congratulazioni! Hai gi‡ l'ultima versione..."
+msgstr "Congratulazioni! Hai gi√† l'ultima versione..."
 
 #: plugin.py:343
 #, python-format

@@ -27,7 +27,7 @@ msgid "Convert"
 msgstr "Цонверт"
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "Да ли желите да инсталирате ажурирање ( %с ) сада?"
+msgstr "Да ли желите да инсталирате ажурирање ( %s ) сада?"
 
 msgid "Exit"
 msgstr "Изађи"

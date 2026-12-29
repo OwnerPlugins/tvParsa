@@ -26,7 +26,7 @@ msgid "Convert"
 msgstr "ئايلاندۇرۇش"
 
 msgid "Do you want to install update ( %s ) now?"
-msgstr "ھازىر يېڭىلاش (% s) نى قاچىلىماقچىمۇ؟"
+msgstr "ھازىر يېڭىلاش (%s) نى قاچىلىماقچىمۇ؟"
 
 msgid "Exit"
 msgstr "چىقىش"

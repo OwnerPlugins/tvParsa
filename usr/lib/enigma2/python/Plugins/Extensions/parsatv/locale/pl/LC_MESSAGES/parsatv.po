@@ -18,7 +18,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
 msgid "Back"
-msgstr "Z powrotem"
+msgstr "Wstecz"
 
 #, fuzzy
 msgid "Bouquets reloaded."
@@ -40,7 +40,7 @@ msgid "Error loading page"
 msgstr "Błąd ładowania strony"
 
 msgid "Exit"
-msgstr "Wyjście"
+msgstr "Wyjdź"
 
 msgid "Loading data... Please wait"
 msgstr "Ładowanie danych... Proszę czekać"
@@ -61,7 +61,7 @@ msgid "Persian category not found"
 msgstr "Nie znaleziono kategorii perskiej"
 
 msgid "Play"
-msgstr "Grać"
+msgstr "Odtwórz"
 
 msgid "Please select ..."
 msgstr "Proszę wybrać..."

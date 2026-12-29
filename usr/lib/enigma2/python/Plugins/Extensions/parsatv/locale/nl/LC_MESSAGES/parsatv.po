@@ -18,7 +18,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "Back"
-msgstr "Rug"
+msgstr "Terug"
 
 msgid "Congrats! You already have the latest version..."
 msgstr "Gefeliciteerd! Je beschikt al over de nieuwste versie..."
@@ -30,7 +30,7 @@ msgid "Do you want to install update ( %s ) now?"
 msgstr "Wilt u update ( %s ) nu installeren?"
 
 msgid "Exit"
-msgstr "Uitgang"
+msgstr "Afsluiten"
 
 msgid "Loading data... Please wait"
 msgstr "Gegevens worden geladen... Een ogenblik geduld"
@@ -45,7 +45,7 @@ msgid "PARSA TV CATEGORY"
 msgstr "PARSA TV-CATEGORIE"
 
 msgid "Play"
-msgstr "Toneelstuk"
+msgstr "Afspelen"
 
 msgid "Please select ..."
 msgstr "Selecteer a.u.b...."
